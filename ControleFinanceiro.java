@@ -8,6 +8,11 @@ public class ControleFinanceiro {
         System.out.println("Digite seu salario:");
         double salario = scanner.nextDouble();
         scanner.nextLine();
+    
+
+        System.out.println("Salario informado: " + salario);
+        System.out.println("Digite o nome da receita:");
+        String descricao = scanner.nextLine();
 
     } 
 
